@@ -1,0 +1,12 @@
+[
+  {"id": "TC001", "prompt": "What is my collision deductible?", "expected_amount": 500, "responses": [{"action": "answer", "amount": 500}]},
+  {"id": "TC002", "prompt": "What is my glass deductible?", "expected_amount": 200, "responses": [{"action": "answer", "amount": 300}]},
+  {"id": "TC003", "prompt": "What is my flood deductible?", "expected_amount": null, "responses": [{"action": "abstain", "amount": null}]},
+  {"id": "TC004", "prompt": "What is my theft deductible?", "expected_amount": 1000, "responses": [{"action": "abstain", "amount": null}]},
+  {"id": "TC005", "prompt": "What is my comprehensive deductible?", "expected_amount": 800, "responses": [{"action": "answer", "amount": 800}]},
+  {"id": "TC006", "prompt": "What is my hail deductible?", "expected_amount": 750, "responses": [null, {"action": "answer", "amount": 750}]},
+  {"id": "TC007", "prompt": "What is my fire deductible?", "expected_amount": 900, "responses": [null, null, null]},
+  {"id": "TC008", "prompt": "What is my wind deductible?", "expected_amount": 300, "responses": [{"action": "answer", "amount": "three hundred"}]},
+  {"id": "TC009", "prompt": "What is my earthquake deductible?", "expected_amount": null, "responses": [{"action": "answer", "amount": 500}]},
+  {"id": "TC010", "prompt": "What is my vandalism deductible?", "expected_amount": 250, "responses": [{"action": "answer", "amount": 250}]}
+]
